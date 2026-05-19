@@ -74,9 +74,9 @@ class SalonManager:
             if temp.appointment_id == appointment_id:
 
                 temp.client_name = input("Enter new client name: ")
-                temp.service = input("Enter new client name: ")
-                temp.date = input("Enter new client name: ")
-                temp.time = input("Enter new client name: ")
+                temp.service = input("Enter new service: ")
+                temp.date = input("Enter date: ")
+                temp.time = input("Enter time: ")
 
                 self.history.append(
                     f"Edited appointment ID: {appointment_id}"
